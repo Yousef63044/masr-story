@@ -887,3 +887,10 @@ img,video,iframe,svg,canvas{max-width:100%}
 img,video{height:auto}
 :where(div,section,article,figure,main,header,footer,nav,ul,ol,li,form,fieldset){min-width:0}
 :where(.wrap,.container,.prose,.hero-in,.grid,.split,.city,.card,.row,.flex){max-width:100%}
+
+/* ---------- narrow phones: keep the fixed top bar inside the viewport ---------- */
+@media (max-width:420px){
+  .topbar{font-size:9.5px;gap:6px}
+  .topbar__count{letter-spacing:.04em}
+  .topbar__mark{letter-spacing:.10em}
+}
