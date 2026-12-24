@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>مصر — رحلة بالتمرير</title>
+    <meta
+      name="description"
+      content="رحلة بالتمرير في مصر: النيل، الهرم، الذهب، القاهرة، الجنوب، ثم الفصل التالي. موقع مكتوب بـHTML وCSS وJavaScript فقط."
+    />
+    <meta name="theme-color" content="#08080a" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2308080a'/%3E%3Cpath d='M16 6 L26 26 H6 Z' fill='%23c25b33'/%3E%3C/svg%3E" />
+
+    <link rel="preload" href="assets/fonts/Amiri-400-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/img/hero-d-1280.webp"
+      imagesrcset="assets/img/hero-m-540.webp 540w, assets/img/hero-m-810.webp 810w, assets/img/hero-d-1280.webp 1280w, assets/img/hero-d-1900.webp 1900w"
+      imagesizes="100vw"
+    />
+
+    <link rel="stylesheet" href="assets/css/fonts.css?v=11" />
+    <link rel="stylesheet" href="assets/css/site.css?v=11" />
+    <script>
+      document.documentElement.classList.remove("no-js");
+    </script>
+  </head>
+
+  <body>
+    <a class="skip" href="#river">تجاوز إلى الرحلة</a>
+
+    <div class="progress" aria-hidden="true"><i></i></div>
+
+    <header class="topbar">
+      <span class="topbar__mark">EG · 2026</span>
+      <span class="topbar__count" aria-hidden="true"><b id="chNum">٠٠</b><span>—</span><span>٠٦</span></span>
+    </header>
+
+    <nav class="rail" aria-label="فصول الرحلة">
+      <ol>
+        <li><a href="#hero" data-rail="hero"><span class="rail__label">المدخل</span><span class="rail__dot"></span></a></li>
+        <li><a href="#river" data-rail="river"><span class="rail__label">النهر</span><span class="rail__dot"></span></a></li>
+        <li><a href="#stone" data-rail="stone"><span class="rail__label">الحجر</span><span class="rail__dot"></span></a></li>
+        <li><a href="#gold" data-rail="gold"><span class="rail__label">الذهب</span><span class="rail__dot"></span></a></li>
+        <li><a href="#city" data-rail="city"><span class="rail__label">المدينة</span><span class="rail__dot"></span></a></li>
+        <li><a href="#south" data-rail="south"><span class="rail__label">الجنوب</span><span class="rail__dot"></span></a></li>
+        <li><a href="#next" data-rail="next"><span class="rail__label">الفصل التالي</span><span class="rail__dot"></span></a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="hero" data-hero>
+        <div class="hero__media" data-hero-media>
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              type="image/webp"
+              srcset="assets/img/hero-m-540.webp 540w, assets/img/hero-m-810.webp 810w"
+              sizes="100vw"
+            />
+            <img
+              src="assets/img/hero-d-1280.webp"
+              srcset="assets/img/hero-d-1280.webp 1280w, assets/img/hero-d-1900.webp 1900w"
+              sizes="100vw"
+              width="1900"
+              height="1188"
+              alt="أهرامات الجيزة الثلاثة في ضوء الغروب"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+        </div>
+        <div class="hero__veil" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <p class="kicker is-in">
+            <span class="kicker__num">00</span>
+            <span class="kicker__rule" aria-hidden="true"></span>
+            <span>رحلة بالتمرير · ستة فصول</span>
+          </p>
+
+          <h1 class="hero__title"><span class="ln"><span style="--d: 0.15s">مصر</span></span></h1>
+
+          <p class="hero__sub">
+            <span class="ln"><span style="--d: 0.32s">بلدٌ يبني فوق ما بناه أمس،</span></span>
+            <span class="ln"><span style="--d: 0.42s">ولا يهدمه.</span></span>
+          </p>
+
+          <p class="hero__meta is-in">
+            <span>يوسف أحمد</span>
+            <span>طالب تطوير ويب</span>
+            <span>١٨ سنة</span>
+          </p>
+        </div>
+
+        <a class="cue" href="#river" aria-label="ابدأ الرحلة"><span>مرّر</span><i aria-hidden="true"></i></a>
+      </section>
+
+      <!-- ================= 01 · النهر ================= -->
+      <section class="ch" id="river" data-ch="01" aria-labelledby="river-t">
+        <div class="ch__stage" data-stage>
+          <div class="ch__media" data-media style="--tone: #4c5256; --pos: 50% 45%">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/river-m-540.webp 540w, assets/img/river-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/river-d-1280.webp"
+                srcset="assets/img/river-d-1280.webp 1280w, assets/img/river-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="قارب فلوكة بشراع أبيض على النيل في أسوان"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="ch__veil" aria-hidden="true"></div>
+          <div class="ch__shade" data-shade aria-hidden="true"></div>
+
+          <div class="ch__grid">
+            <div class="ch__head">
+              <p class="kicker"><span class="kicker__num">01</span><span class="kicker__rule" aria-hidden="true"></span><span>النهر</span></p>
+              <h2 class="ch__title" id="river-t">
+                <span class="ln"><span>كلُّ شيء</span></span>
+                <span class="ln"><span style="--d: 0.08s">يبدأ من هنا</span></span>
+              </h2>
+            </div>
+
+            <div class="ch__body">
+              <p class="lede rv">
+                قبل الأهرامات، وقبل القاهرة، كان هناك خطٌّ أزرق يعبر الصحراء.
+              </p>
+              <p class="rv" style="--d: 0.08s">
+                النيل يعبر ٦٦٥٠ كيلومترًا من قلب أفريقيا إلى البحر المتوسط، ثم يهبط شمالًا حتى يدخل مصر.
+                من أسوان إلى الإسكندرية، المدن كلها تصطف على ضفتيه: أسوان، الأقصر، سوهاج، أسيوط، المنيا،
+                القاهرة، ثم الدلتا.
+              </p>
+              <dl class="stats rv" style="--d: 0.16s">
+                <div class="stat">
+                  <dt>طول النيل</dt>
+                  <dd><span class="num" data-to="6650">٠</span><span class="unit">كم</span></dd>
+                </div>
+              </dl>
+              <p class="credit">صورة: <a href="https://unsplash.com/@colin_hobson" rel="noopener">@colin_hobson</a> / Unsplash</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 02 · الحجر ================= -->
+      <section class="ch" id="stone" data-ch="02" aria-labelledby="stone-t">
+        <div class="ch__stage" data-stage>
+          <div class="ch__media" data-media style="--tone: #77716a; --pos: 50% 50%">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/stone-m-540.webp 540w, assets/img/stone-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/stone-d-1280.webp"
+                srcset="assets/img/stone-d-1280.webp 1280w, assets/img/stone-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="هرم خفرع في الصحراء، وفي المقدمة ركّاب جمال"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="ch__veil" aria-hidden="true"></div>
+          <div class="ch__shade" data-shade aria-hidden="true"></div>
+
+          <div class="ch__grid">
+            <div class="ch__head">
+              <p class="kicker"><span class="kicker__num">02</span><span class="kicker__rule" aria-hidden="true"></span><span>الحجر</span></p>
+              <h2 class="ch__title" id="stone-t">
+                <span class="ln"><span>٢٫٣ مليون كتلة،</span></span>
+                <span class="ln"><span style="--d: 0.08s">وبلا آلة واحدة</span></span>
+              </h2>
+            </div>
+
+            <div class="ch__body">
+              <p class="lede rv">الهرم الأكبر ظلّ أطول ما بناه الإنسان ٣٧٠٠ سنة.</p>
+              <p class="rv" style="--d: 0.08s">
+                بُني حوالي ٢٦٠٠ قبل الميلاد في عهد خوفو، وارتفاعه الأصلي ١٤٦٫٦ مترًا؛ اليوم ١٣٨٫٥ مترًا،
+                بعد أن فُقد غلافه الجيري الأملس. قاعدته ٢٣٠٫٣٣ مترًا، وحجارته تُقدَّر بـ٢٫٣ مليون كتلة.
+              </p>
+              <dl class="stats rv" style="--d: 0.16s">
+                <div class="stat">
+                  <dt>الارتفاع الأصلي</dt>
+                  <dd><span class="num" data-to="146.6" data-dec="1">٠</span><span class="unit">م</span></dd>
+                </div>
+                <div class="stat">
+                  <dt>الكتل الحجرية</dt>
+                  <dd><span class="num" data-to="2.3" data-dec="1">٠</span><span class="unit">مليون</span></dd>
+                </div>
+              </dl>
+              <p class="credit">صورة: <a href="https://unsplash.com/@jeremybishop" rel="noopener">@jeremybishop</a> / Unsplash</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 03 · الذهب ================= -->
+      <section class="ch" id="gold" data-ch="03" aria-labelledby="gold-t">
+        <div class="ch__stage" data-stage>
+          <div class="ch__media" data-media style="--tone: #0e0b08; --pos: 50% 42%">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/gold-m-540.webp 540w, assets/img/gold-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/gold-d-1280.webp"
+                srcset="assets/img/gold-d-1280.webp 1280w, assets/img/gold-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="قناع توت عنخ آمون الذهبي معروضًا في إضاءة خافتة"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="ch__veil" aria-hidden="true"></div>
+          <div class="ch__shade" data-shade aria-hidden="true"></div>
+
+          <div class="ch__grid">
+            <div class="ch__head">
+              <p class="kicker"><span class="kicker__num">03</span><span class="kicker__rule" aria-hidden="true"></span><span>الذهب</span></p>
+              <h2 class="ch__title" id="gold-t">
+                <span class="ln"><span>عشرة كيلو من الذهب،</span></span>
+                <span class="ln"><span style="--d: 0.08s">لوجهٍ واحد</span></span>
+              </h2>
+            </div>
+
+            <div class="ch__body">
+              <p class="lede rv">قناع توت عنخ آمون: طبقتان من الذهب الخالص، ٢٣ قيراطًا.</p>
+              <p class="rv" style="--d: 0.08s">
+                صُنع ليُرى إلى الأبد، ثم بقي في الظلام نحو ٣٢٠٠ سنة حتى وجده هوارد كارتر سنة ١٩٢٢.
+                الذهب هنا ليس زينة؛ إنه طريقةٌ لقول إن الوقت نفسه يمكن أن يُحفظ.
+              </p>
+              <dl class="stats rv" style="--d: 0.16s">
+                <div class="stat">
+                  <dt>وزن القناع</dt>
+                  <dd><span class="num" data-to="10.23" data-dec="2">٠</span><span class="unit">كجم</span></dd>
+                </div>
+              </dl>
+              <p class="credit">صورة: <a href="https://unsplash.com/@kimsuzi08" rel="noopener">@kimsuzi08</a> / Unsplash</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= INTERLUDE ================= -->
+      <section class="interlude" id="interlude" aria-label="اقتباس">
+        <p class="interlude__mark rv">HERODOTUS · BOOK II</p>
+        <blockquote class="rv" style="--d: 0.06s">مصر هبةُ النيل.</blockquote>
+        <p class="interlude__by rv" style="--d: 0.12s">هيرودوت، «التاريخ» — كُتبت قبل ٢٤٠٠ سنة</p>
+        <span class="interlude__rule" aria-hidden="true"></span>
+      </section>
+
+      <!-- ================= 04 · المدينة ================= -->
+      <section class="ch" id="city" data-ch="04" aria-labelledby="city-t">
+        <div class="ch__stage" data-stage>
+          <div class="ch__media" data-media style="--tone: #625750; --pos: 50% 50%">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/city-m-540.webp 540w, assets/img/city-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/city-d-1280.webp"
+                srcset="assets/img/city-d-1280.webp 1280w, assets/img/city-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="أفق القاهرة عند الغروب، ومسجد الرفاعي ومسجد السلطان حسن في المقدمة"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="ch__veil" aria-hidden="true"></div>
+          <div class="ch__shade" data-shade aria-hidden="true"></div>
+
+          <div class="ch__grid">
+            <div class="ch__head">
+              <p class="kicker"><span class="kicker__num">04</span><span class="kicker__rule" aria-hidden="true"></span><span>المدينة</span></p>
+              <h2 class="ch__title" id="city-t">
+                <span class="ln"><span>القاهرة:</span></span>
+                <span class="ln"><span style="--d: 0.08s">طبقة فوق طبقة</span></span>
+              </h2>
+            </div>
+
+            <div class="ch__body">
+              <p class="lede rv">الفسطاط ٦٤١، ثم العسكر، ثم القطائع، ثم القاهرة ٩٦٩.</p>
+              <p class="rv" style="--d: 0.08s">
+                كل من حكم مصر بنى طبقة، ولم يهدم ما قبلها. القاهرة الفاطمية بدأت قصرًا وجامعًا — الأزهر
+                بين ٩٧٠ و٩٧٢ — ثم صارت مدينة. المشي في شارع المعز اليوم يعني المرور على ألف سنة في نصف ساعة.
+              </p>
+              <dl class="stats rv" style="--d: 0.16s">
+                <div class="stat">
+                  <dt>تأسيس القاهرة</dt>
+                  <dd><span class="num" data-to="969">٠</span><span class="unit">م</span></dd>
+                </div>
+              </dl>
+              <p class="credit">صورة: <a href="https://unsplash.com/@esh3rwy" rel="noopener">@esh3rwy</a> / Unsplash</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 05 · الجنوب ================= -->
+      <section class="ch" id="south" data-ch="05" aria-labelledby="south-t">
+        <div class="ch__stage" data-stage>
+          <div class="ch__media" data-media style="--tone: #605850; --pos: 50% 52%">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/south-m-540.webp 540w, assets/img/south-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/south-d-1280.webp"
+                srcset="assets/img/south-d-1280.webp 1280w, assets/img/south-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="واجهة معبد أبو سمبل وتماثيل رمسيس الثاني الأربعة"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="ch__veil" aria-hidden="true"></div>
+          <div class="ch__shade" data-shade aria-hidden="true"></div>
+
+          <div class="ch__grid">
+            <div class="ch__head">
+              <p class="kicker"><span class="kicker__num">05</span><span class="kicker__rule" aria-hidden="true"></span><span>الجنوب</span></p>
+              <h2 class="ch__title" id="south-t">
+                <span class="ln"><span>معبدٌ مشى</span></span>
+                <span class="ln"><span style="--d: 0.08s">١٨٠ مترًا</span></span>
+              </h2>
+            </div>
+
+            <div class="ch__body">
+              <p class="lede rv">أبو سمبل كان سيغرق، ففكّوه إلى أكثر من ألف كتلة ورفعوه.</p>
+              <p class="rv" style="--d: 0.08s">
+                نحته رمسيس الثاني في الصخر حوالي ١٢٦٤ قبل الميلاد. وفي ١٩٦٠ أطلقت اليونسكو حملة دولية
+                لإنقاذ آثار النوبة من بحيرة السد العالي، ساهمت فيها خمسون دولة. نُقل المعبد ٦٤ مترًا أعلى
+                و١٨٠ مترًا إلى الداخل، وأُعيد افتتاحه في ٢٢ سبتمبر ١٩٦٨.
+              </p>
+              <dl class="stats rv" style="--d: 0.16s">
+                <div class="stat">
+                  <dt>ارتفاع النقل</dt>
+                  <dd><span class="num" data-to="64">٠</span><span class="unit">م</span></dd>
+                </div>
+                <div class="stat">
+                  <dt>وزن الكتلة الواحدة</dt>
+                  <dd><span class="num" data-to="30">٠</span><span class="unit">طنًا</span></dd>
+                </div>
+              </dl>
+              <p class="credit">صورة: <a href="https://unsplash.com/@weichen" rel="noopener">@weichen</a> / Unsplash</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 06 · الفصل التالي ================= -->
+      <section class="ch" id="next" data-ch="06" aria-labelledby="next-t">
+        <div class="ch__stage" data-stage>
+          <div class="ch__media" data-media style="--tone: #706d68; --pos: 50% 42%">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/bridge-m-540.webp 540w, assets/img/bridge-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/bridge-d-1280.webp"
+                srcset="assets/img/bridge-d-1280.webp 1280w, assets/img/bridge-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="جامع أورطاكوي وجسر البوسفور ينعكسان على الماء في إسطنبول"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="ch__veil" aria-hidden="true"></div>
+          <div class="ch__shade" data-shade aria-hidden="true"></div>
+
+          <div class="ch__grid">
+            <div class="ch__head">
+              <p class="kicker"><span class="kicker__num">06</span><span class="kicker__rule" aria-hidden="true"></span><span>الفصل التالي</span></p>
+              <h2 class="ch__title" id="next-t">
+                <span class="ln"><span>جسرٌ بين</span></span>
+                <span class="ln"><span style="--d: 0.08s">قارّتين</span></span>
+              </h2>
+            </div>
+
+            <div class="ch__body">
+              <p class="lede rv">إسطنبول مدينة على قارتين، يفصلها البوسفور ويصلها في الوقت نفسه.</p>
+              <p class="rv" style="--d: 0.08s">
+                أتعلّم بناء الويب منذ سنوات، وتعلّمت من مصر أن أفضل ما يُبنى هو ما يُبنى فوق شيء آخر:
+                طبقة تُحمل، لا تُهدم. أريد أن أكمل التعلّم في تركيا، حيث المدينة نفسها درسٌ في هذا.
+              </p>
+              <p class="rv" style="--d: 0.16s">تقديم لمنحة <b lang="tr">Türkiye Bursları</b> في ٢٠٢٦.</p>
+              <p class="credit">صورة: <a href="https://unsplash.com/@meric" rel="noopener">@meric</a> / Unsplash</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CLOSING ================= -->
+      <section class="closing" id="close" data-closing aria-labelledby="close-t">
+        <div class="closing__stage" data-close-stage>
+          <div class="closing__frame" data-close-frame>
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                type="image/webp"
+                srcset="assets/img/closing-m-540.webp 540w, assets/img/closing-m-810.webp 810w"
+                sizes="100vw"
+              />
+              <img
+                src="assets/img/closing-d-1280.webp"
+                srcset="assets/img/closing-d-1280.webp 1280w, assets/img/closing-d-1900.webp 1900w"
+                sizes="100vw"
+                width="1280"
+                height="800"
+                alt="عبّارة تعبر البوسفور وأفق إسطنبول خلفها"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+
+          <div class="closing__text">
+            <h2 class="closing__title" id="close-t">
+              <span class="ln"><span>هذه ليست نهاية</span></span>
+              <span class="ln"><span style="--d: 0.08s">الحكاية.</span></span>
+            </h2>
+            <p class="closing__note rv">
+              هذه أول تمريرة. كل ما رأيته فوق ليس فيديو ولا قالبًا جاهزًا: هو صفحة واحدة، مكتوبة سطرًا
+              سطرًا، تتحرك لأنك أنت من حرّكها.
+            </p>
+            <p class="closing__sign rv" style="--d: 0.1s">
+              <b>يوسف أحمد</b>
+              <span>طالب تطوير ويب · مصر</span>
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <div class="closing__body">
+          <h3>كيف بُني هذا؟</h3>
+          <p>
+            HTML وCSS وJavaScript فقط، بلا مكتبات ولا خطوة بناء. الصور محسّنة بصيغة WebP وبأحجام
+            مناسبة لكل شاشة، والخطوط مستضافة محليًا، والحركة كلها على <span dir="ltr">transform</span>
+            و<span dir="ltr">opacity</span> لتبقى سلسة على هاتف متوسط. التفاصيل الكاملة في ملف
+            <span dir="ltr">README.md</span> المرفق مع الملفات.
+          </p>
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="foot">
+      <div class="foot__grid">
+        <div>
+          <h4>الصور</h4>
+          <ul>
+            <li><a href="https://unsplash.com/@andreeamun" rel="noopener">@andreeamun</a> — الغروب على الأهرامات</li>
+            <li><a href="https://unsplash.com/@colin_hobson" rel="noopener">@colin_hobson</a> — فلوكة على النيل</li>
+            <li><a href="https://unsplash.com/@jeremybishop" rel="noopener">@jeremybishop</a> — هرم خفرع</li>
+            <li><a href="https://unsplash.com/@kimsuzi08" rel="noopener">@kimsuzi08</a> — قناع توت عنخ آمون</li>
+            <li><a href="https://unsplash.com/@esh3rwy" rel="noopener">@esh3rwy</a> — القاهرة</li>
+            <li><a href="https://unsplash.com/@weichen" rel="noopener">@weichen</a> — أبو سمبل</li>
+            <li><a href="https://unsplash.com/@meric" rel="noopener">@meric</a> — أورطاكوي</li>
+            <li><a href="https://unsplash.com/@yapici" rel="noopener">@yapici</a> — عبّارة البوسفور</li>
+          </ul>
+          <p style="margin-block-start: 0.6rem">
+            كل الصور من <a href="https://unsplash.com/license" rel="noopener">Unsplash</a>، رخصة تسمح
+            الاستخدام المجاني مع ذكر المصوّر.
+          </p>
+        </div>
+
+        <div>
+          <h4>الخطوط</h4>
+          <ul>
+            <li><span dir="ltr">Amiri</span> — خالد حسني (رخصة <span dir="ltr">OFL</span>)</li>
+            <li><span dir="ltr">IBM Plex Sans Arabic</span> — IBM (رخصة <span dir="ltr">OFL</span>)</li>
+            <li><span dir="ltr">IBM Plex Mono</span> — IBM (رخصة <span dir="ltr">OFL</span>)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>الأرقام والمصادر</h4>
+          <ul>
+            <li>طول النيل ٦٦٥٠ كم — <a href="https://www.britannica.com/place/Nile-River" rel="noopener">Britannica</a></li>
+            <li>الهرم الأكبر: الارتفاع والكتل — <a href="https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" rel="noopener">Wikipedia</a></li>
+            <li>قناع توت عنخ آمون: ١٠٫٢٣ كجم — <a href="https://en.wikipedia.org/wiki/Mask_of_Tutankhamun" rel="noopener">Wikipedia</a></li>
+            <li>تأسيس القاهرة ٩٦٩ — <a href="https://en.wikipedia.org/wiki/Cairo" rel="noopener">Wikipedia</a></li>
+            <li>نقل أبو سمبل ١٩٦٨ — <a href="https://whc.unesco.org/en/story-abu-simbel/" rel="noopener">UNESCO</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="foot__end">
+        <span>يوسف أحمد · ٢٠٢٦</span>
+        <span>HTML · CSS · JavaScript — بلا مكتبات</span>
+      </div>
+    </footer>
+
+    <script src="assets/js/site.js?v=11" defer></script>
+  </body>
+</html>
