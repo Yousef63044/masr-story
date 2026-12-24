@@ -269,3 +269,9 @@
     start();
   }
 })();
+
+  /* reveal-failsafe: nothing may stay invisible if a callback never arrives */
+  setTimeout(function () {
+    document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('is-in'); });
+    document.querySelectorAll('.ln > span').forEach(function (el) { el.classList.add('is-in'); });
+  }, 2500);
