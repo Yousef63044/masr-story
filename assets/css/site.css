@@ -894,3 +894,12 @@ img,video{height:auto}
   .topbar__count{letter-spacing:.04em}
   .topbar__mark{letter-spacing:.10em}
 }
+
+/* narrow phones: the fixed top bar must never run past either edge */
+.topbar{overflow:hidden}
+.topbar__mark,.topbar__count{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:480px){
+  .topbar{font-size:10px;gap:8px}
+  .topbar__count{letter-spacing:.03em}
+  .topbar__mark{letter-spacing:.08em}
+}
